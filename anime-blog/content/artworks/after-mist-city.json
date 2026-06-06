@@ -1,0 +1,15 @@
+{
+  "slug": "after-mist-city",
+  "title": "终雾之后",
+  "description": "旅人站在废弃高架上，第一次看见归档城仍未熄灭的灯。",
+  "image": "/images/after-mist-city.png",
+  "model": "Image Generation",
+  "prompt": "雨后废弃铁路高台，成年旅行者背影，远处巨大异世界城市，低饱和蓝紫黄昏，轻小说封面级构图",
+  "negativePrompt": "文字，水印，飞船，霓虹广告，暴露服装，过曝",
+  "date": "2026-06-04",
+  "tags": ["归档城", "城市", "轻小说"],
+  "project": "终雾计划",
+  "characterSlugs": ["fujimori-kiriya"],
+  "worldSlugs": ["archive-city"],
+  "isPromptPublic": false
+}

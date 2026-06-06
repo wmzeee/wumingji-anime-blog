@@ -1,0 +1,31 @@
+{
+  "slug": "mascot-room-teaser",
+  "title": "看板娘深夜值班 · 预告片",
+  "description": "无名姬在雨夜房间整理档案的十秒角色氛围短片方案。",
+  "cover": "/images/hero-mascot.png",
+  "platform": "待定",
+  "prompt": "成年二次元宅女助手坐在雨夜书房，缓慢眨眼，台灯轻微闪动，窗外雨滴滑落，镜头极慢推进，克制低饱和",
+  "bgm": "原创环境氛围音占位",
+  "dialogue": ["又来翻这些奇怪的设定了？", "……算了，别把顺序弄乱。"],
+  "storyboard": [
+    {
+      "shot": 1,
+      "duration": "5s",
+      "framing": "中远景缓推",
+      "description": "房间与角色整体，先让观众感受到雨夜环境"
+    },
+    {
+      "shot": 2,
+      "duration": "5s",
+      "framing": "近景",
+      "description": "角色抬眼看向镜头，字幕位置留在左下",
+      "dialogue": "又来翻这些奇怪的设定了？"
+    }
+  ],
+  "process": ["角色设定确认", "镜头表", "关键帧", "视频生成", "字幕与音效"],
+  "date": "2026-06-02",
+  "tags": ["看板娘", "宅房夜色", "角色短片"],
+  "project": "无名の幻想乡",
+  "characterSlugs": ["night-assistant"],
+  "worldSlugs": ["fantasy-archive"]
+}

@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "slug": "posts",
+      "label": "文章",
+      "description": "随笔、教程、分析、开发日志与作品发布。",
+      "contentTypes": ["post"]
+    },
+    {
+      "slug": "novels",
+      "label": "小说与章节",
+      "description": "小说作品元数据、分卷和章节正文。",
+      "contentTypes": ["novel", "chapter"]
+    },
+    {
+      "slug": "settings",
+      "label": "设定档案",
+      "description": "角色、世界观和相关设定记录。",
+      "contentTypes": ["character", "world"]
+    },
+    {
+      "slug": "ai-works",
+      "label": "AI 作品",
+      "description": "AI 图片、AI 视频及其制作过程。",
+      "contentTypes": ["artwork", "video"]
+    },
+    {
+      "slug": "prompts",
+      "label": "提示词与模板",
+      "description": "图像、视频、写作和分镜模板。",
+      "contentTypes": ["prompt"]
+    }
+  ]
+}

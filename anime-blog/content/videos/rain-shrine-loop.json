@@ -1,0 +1,24 @@
+{
+  "slug": "rain-shrine-loop",
+  "title": "雨中神社 · 循环镜头实验",
+  "description": "用于测试雨丝、灯笼反光和无缝循环的短镜头记录。",
+  "cover": "/images/rainy-shrine.png",
+  "platform": "本地实验",
+  "prompt": "固定镜头，午夜旧神社，细雨持续落下，纸灯笼轻微摇晃，石板反光缓慢变化，无人物，无缝循环",
+  "bgm": "无，仅保留雨声音效占位",
+  "dialogue": [],
+  "storyboard": [
+    {
+      "shot": 1,
+      "duration": "6s",
+      "framing": "固定大全景",
+      "description": "鸟居、石阶与灯笼保持稳定，仅雨和树枝运动"
+    }
+  ],
+  "process": ["静帧构图", "运动区域标注", "循环生成", "首尾帧校正"],
+  "date": "2026-06-03",
+  "tags": ["神社", "循环镜头", "环境动画"],
+  "project": "幻想乡档案",
+  "characterSlugs": [],
+  "worldSlugs": ["archive-city"]
+}

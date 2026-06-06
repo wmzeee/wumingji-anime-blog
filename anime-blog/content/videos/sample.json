@@ -1,0 +1,20 @@
+{
+  "slug": "archive-city-night-walk",
+  "title": "归档城夜行 · 概念短片",
+  "description": "用于测试 AI 视频页面数据结构的示例项目。",
+  "cover": "/images/after-mist-city.png",
+  "platform": "待定",
+  "prompt": "雨后城市，缓慢推进，远处灯光逐渐亮起。",
+  "bgm": "未配置，第一版不放置未经授权音乐。",
+  "dialogue": ["如果这里没有名字，那就先把它记下来。"],
+  "storyboard": [
+    { "shot": 1, "duration": "4s", "framing": "全景", "description": "废弃站台与雨后城市" },
+    { "shot": 2, "duration": "3s", "framing": "中景", "description": "旅人背影停在栏杆前" }
+  ],
+  "process": ["脚本", "分镜", "图像生成", "视频生成", "剪辑"],
+  "date": "2026-06-06",
+  "tags": ["归档城", "雨夜", "概念短片"],
+  "project": "终雾计划",
+  "characterSlugs": ["fujimori-kiriya"],
+  "worldSlugs": ["archive-city"]
+}

@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.npm-cache/
+out/
+*.log
+*.tsbuildinfo
+.dev-server*.log
+.DS_Store
+.env*
+!.env.example

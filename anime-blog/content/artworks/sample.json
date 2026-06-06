@@ -1,0 +1,15 @@
+{
+  "slug": "rain-shrine",
+  "title": "雨中神社 · 概念图",
+  "description": "旧世界入口的第一次视觉尝试。",
+  "image": "/images/rainy-shrine.png",
+  "model": "Image Generation",
+  "prompt": "雨夜中的旧神社入口，深蓝低饱和动画场景。",
+  "negativePrompt": "文字，水印，过度饱和",
+  "date": "2026-06-06",
+  "tags": ["雨夜", "神社", "世界观"],
+  "project": "幻想乡档案",
+  "characterSlugs": ["shirogane-nemuri"],
+  "worldSlugs": ["archive-city"],
+  "isPromptPublic": true
+}

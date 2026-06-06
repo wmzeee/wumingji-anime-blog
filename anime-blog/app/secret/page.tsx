@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { AlertTriangle, ArrowLeft, LockKeyhole } from "lucide-react";
+export const metadata: Metadata = { title: "未公开世界线" };
+export default function SecretPage() { return <div className="site-container grid min-h-[82vh] place-items-center py-28"><section className="archive-panel relative max-w-2xl overflow-hidden rounded-lg p-8 text-center sm:p-14"><div className="absolute inset-x-0 top-0 h-px bg-[color:var(--accent)] shadow-[0_0_18px_var(--accent)]"/><AlertTriangle size={42} className="mx-auto text-accent" /><p className="mt-6 text-xs tracking-[0.35em] text-muted">BAD END / RESTRICTED ARCHIVE</p><h1 className="font-display mt-5 text-3xl tracking-wider sm:text-5xl">你找到了一个还没写完的世界线。</h1><p className="mt-6 leading-8 text-muted">这里存放着不应该被公开的废稿。也可能只是它们还没有准备好成为故事。</p><div className="mt-7 flex items-center justify-center gap-2 text-xs text-accent"><LockKeyhole size={14}/> ACCESS DENIED · 00-UNKNOWN</div><Link href="/" className="mt-8 inline-flex items-center gap-2 border-b border-[color:var(--accent)] pb-1 text-accent"><ArrowLeft size={15}/> 回到仍然存在的世界</Link></section></div>; }

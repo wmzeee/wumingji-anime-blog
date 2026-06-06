@@ -1,0 +1,84 @@
+{
+  "tags": [
+    {
+      "slug": "rain-night",
+      "label": "雨夜",
+      "group": "主题",
+      "description": "雨、夜晚与湿润反光构成的安静氛围。",
+      "color": "#7897bd",
+      "aliases": ["夜雨"]
+    },
+    {
+      "slug": "archive",
+      "label": "档案馆",
+      "group": "世界",
+      "description": "与档案、保存、回收和异常记录有关的内容。",
+      "color": "#668e82",
+      "aliases": ["档案", "归档"]
+    },
+    {
+      "slug": "world-line",
+      "label": "世界线",
+      "group": "世界",
+      "description": "平行结局、未发生事件和被删除历史。",
+      "color": "#8b7ca8",
+      "aliases": ["平行世界"]
+    },
+    {
+      "slug": "character-design",
+      "label": "角色设计",
+      "group": "角色",
+      "description": "人物外貌、服装、性格与提示词设计。",
+      "color": "#d39bad",
+      "aliases": ["人设"]
+    },
+    {
+      "slug": "mascot",
+      "label": "看板娘",
+      "group": "角色",
+      "description": "与无名姬、数据之影和站点助手有关的内容。",
+      "color": "#e7a5ba",
+      "aliases": ["无名姬", "数据之影"]
+    },
+    {
+      "slug": "light-novel",
+      "label": "轻小说",
+      "group": "内容",
+      "description": "小说连载、章节与文库式内容。",
+      "color": "#b6a2cf",
+      "aliases": ["小说"]
+    },
+    {
+      "slug": "worldbuilding",
+      "label": "世界观",
+      "group": "内容",
+      "description": "世界、势力、地点、事件与力量体系。",
+      "color": "#7ca39a",
+      "aliases": ["设定"]
+    },
+    {
+      "slug": "prompt-template",
+      "label": "提示词模板",
+      "group": "技术",
+      "description": "可以重复使用的图片、视频和写作提示词结构。",
+      "color": "#8c9cc9",
+      "aliases": ["Prompt"]
+    },
+    {
+      "slug": "nextjs",
+      "label": "Next.js",
+      "group": "技术",
+      "description": "本站开发和前端工程记录。",
+      "color": "#9aa4ad",
+      "aliases": ["Next"]
+    },
+    {
+      "slug": "otaku-room",
+      "label": "宅房夜色",
+      "group": "风格",
+      "description": "电脑屏幕、雨窗与暖色小灯构成的私人空间。",
+      "color": "#a67d73",
+      "aliases": ["宅房", "深夜房间"]
+    }
+  ]
+}

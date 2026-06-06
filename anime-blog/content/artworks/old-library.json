@@ -1,0 +1,15 @@
+{
+  "slug": "old-library-night",
+  "title": "旧图书馆 · 夜",
+  "description": "幻想乡档案馆在停电后的样子，只有一盏不属于任何人的阅读灯亮着。",
+  "image": "/images/archive-library.png",
+  "model": "Image Generation",
+  "prompt": "废弃多层图书馆，午夜，玻璃穹顶有雨，中央蓝色光束，角落一盏暖色阅读灯，日系动画背景，美术设定图",
+  "negativePrompt": "人物，文字，水印，明亮日光，过度魔法粒子",
+  "date": "2026-06-05",
+  "tags": ["图书馆", "档案馆", "夜景"],
+  "project": "幻想乡档案",
+  "characterSlugs": ["night-assistant"],
+  "worldSlugs": ["fantasy-archive"],
+  "isPromptPublic": true
+}

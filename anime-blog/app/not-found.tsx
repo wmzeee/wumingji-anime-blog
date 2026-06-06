@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { AlertTriangle, Home } from "lucide-react";
+import { BackButton } from "@/components/shared/BackButton";
+export default function NotFound() { return <div className="site-container grid min-h-[82vh] place-items-center py-28"><section className="archive-panel max-w-2xl rounded-lg p-8 text-center sm:p-14"><AlertTriangle size={46} className="mx-auto text-accent" /><p className="mt-5 text-xs tracking-[0.35em] text-muted">ERROR 404 / WORLD LINE LOST</p><h1 className="font-display mt-5 text-4xl tracking-wider sm:text-6xl">档案丢失</h1><p className="mt-6 leading-8 text-muted">这里什么都没有。也可能是被某个世界线删掉了。<br/>档案不存在，或已被幻想乡回收。</p><div className="mt-8 flex flex-wrap justify-center gap-5"><Link href="/" className="inline-flex items-center gap-2 text-accent"><Home size={15}/> 返回首页</Link><BackButton /></div></section></div>; }
